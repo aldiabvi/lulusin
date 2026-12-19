@@ -10,7 +10,7 @@ Unduh APK terbaru dari halaman [Releases](https://github.com/aldiabvi/lulusin/re
 
 ## Pembaruan terbaru
 
-Referensi + Traktir kopi QRIS
+Referensi
 
 ## Pembaruan otomatis
 
